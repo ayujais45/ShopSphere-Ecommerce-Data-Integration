@@ -1,0 +1,39 @@
+Dataset,Column,Data Type,Non Null Count
+Website Orders,website_order_id,str,206
+Website Orders,customer_id,str,202
+Website Orders,product_id,str,206
+Website Orders,order_date,str,206
+Website Orders,quantity,str,206
+Website Orders,unit_price,float64,206
+Website Orders,order_status,str,206
+Mobile Application Orders,mobile_order_id,str,170
+Mobile Application Orders,customer_mobile,str,168
+Mobile Application Orders,item_code,str,170
+Mobile Application Orders,purchase_date,str,170
+Mobile Application Orders,item_quantity,int64,170
+Mobile Application Orders,selling_price,float64,168
+Mobile Application Orders,status,str,170
+Customer Master,customer_id,str,105
+Customer Master,customer_name,str,105
+Customer Master,email,str,105
+Customer Master,mobile_number,str,105
+Customer Master,city,str,105
+Customer Master,registration_date,str,105
+Product Master,product_id,str,30
+Product Master,product_name,str,30
+Product Master,category,str,30
+Product Master,brand,str,30
+Product Master,unit_price,float64,30
+Product Master,stock_quantity,int64,30
+Payment Transactions,payment_id,str,365
+Payment Transactions,order_reference,str,365
+Payment Transactions,payment_date,str,365
+Payment Transactions,payment_method,str,365
+Payment Transactions,payment_amount,float64,365
+Payment Transactions,payment_status,str,365
+Delivery Information,delivery_id,str,324
+Delivery Information,order_reference,str,324
+Delivery Information,courier_partner,str,324
+Delivery Information,dispatch_date,str,303
+Delivery Information,delivery_date,str,259
+Delivery Information,delivery_status,str,324

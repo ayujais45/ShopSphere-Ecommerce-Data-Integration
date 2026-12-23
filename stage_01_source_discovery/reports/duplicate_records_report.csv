@@ -1,0 +1,7 @@
+Dataset,Total Records,Duplicate Records,Unique Rows
+Website Orders,206,6,200
+Mobile Application Orders,170,5,165
+Customer Master,105,0,105
+Product Master,30,0,30
+Payment Transactions,365,4,361
+Delivery Information,324,0,324

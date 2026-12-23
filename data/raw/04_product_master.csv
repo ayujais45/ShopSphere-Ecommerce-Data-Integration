@@ -1,0 +1,31 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Wireless Mouse,Electronics,Logitech,799.0,120
+PROD102,Bluetooth Headphones,Electronics,boAt,1499.0,75
+PROD103,Cotton T-Shirt,Fashion,Puma,899.0,200
+PROD104,Running Shoes,Footwear,Adidas,2499.0,60
+PROD105,Water Bottle,Home & Kitchen,Milton,499.0,150
+PROD106,Notebook Set,Stationery,Classmate,199.0,300
+PROD107,Smart Watch,Electronics,Noise,2999.0,45
+PROD108,Backpack,Accessories,Skybags,1299.0,80
+PROD109,Coffee Mug,Home & Kitchen,Cello,349.0,110
+PROD110,Desk Lamp,Home & Kitchen,Philips,1099.0,55
+PROD111,USB Keyboard,Electronics,Logitech,999.0,90
+PROD112,Power Bank,Electronics,Mi,1199.0,8
+PROD113,Bluetooth Speaker,Electronics,JBL,3499.0,40
+PROD114,Denim Jeans,Fashion,Levis,2199.0,110
+PROD115,Hooded Sweatshirt,Fashion,Puma,1799.0,95
+PROD116,Kurta Set,Fashion,Biba,1599.0,70
+PROD117,Sandals,Footwear,Bata,899.0,130
+PROD118,Sports Shoes,Footwear,Campus,1699.0,6
+PROD119,Pressure Cooker,Home & Kitchen,Prestige,2299.0,35
+PROD120,Mixer Grinder,Home & Kitchen,Bajaj,3299.0,25
+PROD121,Bedsheet Set,Home & Kitchen,Bombay Dyeing,1399.0,85
+PROD122,Gel Pen Pack,Stationery,Cello,149.0,400
+PROD123,Office Planner,Stationery,Navneet,299.0,180
+PROD124,Laptop Sleeve,Accessories,AmazonBasics,699.0,100
+PROD125,Sunglasses,Accessories,Fastrack,1299.0,7
+PROD126,Wrist Watch,Accessories,Titan,2799.0,50
+PROD127,Yoga Mat,Sports,Boldfit,799.0,120
+PROD128,Cricket Bat,Sports,SG,1999.0,30
+PROD129,Face Wash,Beauty,Himalaya,249.0,250
+PROD130,Hair Dryer,Beauty,Philips,1499.0,45

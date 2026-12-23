@@ -1,0 +1,15 @@
+Dataset,Business Key,Unique Values,Status
+Website Orders,website_order_id,200,Available - Repeated or Missing
+Website Orders,customer_id,89,Available - Repeated or Missing
+Website Orders,product_id,31,Available - Repeated or Missing
+Mobile Application Orders,mobile_order_id,165,Available - Repeated or Missing
+Mobile Application Orders,customer_mobile,136,Available - Repeated or Missing
+Mobile Application Orders,item_code,31,Available - Repeated or Missing
+Customer Master,customer_id,105,Available - Unique
+Customer Master,mobile_number,105,Available - Unique
+Customer Master,email,105,Available - Unique
+Product Master,product_id,30,Available - Unique
+Payment Transactions,payment_id,361,Available - Repeated or Missing
+Payment Transactions,order_reference,361,Available - Repeated or Missing
+Delivery Information,delivery_id,324,Available - Unique
+Delivery Information,order_reference,324,Available - Unique

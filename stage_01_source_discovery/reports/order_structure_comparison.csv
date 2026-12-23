@@ -1,0 +1,8 @@
+Website Column,Mobile Column,Website Available,Mobile Available,Mapping Status
+website_order_id,mobile_order_id,True,True,Available in both
+customer_id,customer_mobile,True,True,Available in both
+product_id,item_code,True,True,Available in both
+order_date,purchase_date,True,True,Available in both
+quantity,item_quantity,True,True,Available in both
+unit_price,selling_price,True,True,Available in both
+order_status,status,True,True,Available in both

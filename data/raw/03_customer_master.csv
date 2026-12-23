@@ -1,0 +1,106 @@
+customer_id,customer_name,email,mobile_number,city,registration_date
+CUST001,Aarav Sharma,aarav.sharma@example.com,9691389989,Bengaluru,2025-12-03
+CUST002,Diya Reddy,diya.reddy@example.com,9202130339,Hyderabad,2025-11-18
+CUST003,Ishaan Patel,ishaan.patel@example.com,9873124752,Mumbai,2025-01-21
+CUST004,Ananya Rao,ananya.rao@example.com,9468307118,Chennai,2025-12-15
+CUST005,Vihaan Gupta,vihaan.gupta@example.com,9446092119,Pune,2025-06-16
+CUST006,Meera Nair,meera.nair@example.com,9978711217,Kochi,2025-10-01
+CUST007,Arjun Kumar,arjun.kumar@example.com,9413559978,Bengaluru,2025-10-23
+CUST008,Saanvi Das,saanvi.das@example.com,9199983771,Kolkata,2025-04-20
+CUST009,Kabir Singh,kabir.singh@example.com,9696401614,Delhi,2025-12-14
+CUST010,Aadhya Joshi,aadhya.joshi@example.com,9193148368,Mysuru,2025-07-20
+CUST011,Reyansh Verma,reyansh.verma@example.com,9556699470,Hyderabad,2025-08-17
+CUST012,Ira Menon,ira.menon@example.com,9485061725,Coimbatore,2025-06-02
+CUST013,Sneha Sharma,sneha.sharma@example.com,7321819600,Bengaluru,2025-10-09
+CUST014,Rahul Rao,rahul.rao@example.com,9083863794,Warangal,2026-06-02
+CUST015,Rohan Iyer,rohan.iyer@example.com,9654235116,Bengaluru,2025-06-13
+CUST016,Pooja Chowdary,pooja.chowdary@example.com,9407816184,Vijayawada,2025-12-19
+CUST017,Swati Chowdary,swati.chowdary@example.com,9310341316,pune ,2026-01-06
+CUST018,Varun Verma,varun.verma@example.com,7553419283,Bombay,2026-01-09
+CUST019,Varun Kumar,varun.kumar@example.com,9835030564,Bengaluru,2025-10-04
+CUST020,Rahul Joshi,rahul.joshi@example.com,7767242388,Pune,2025-11-19
+CUST021,Harsha Kumar,harsha.kumar@example.com,8532871012,Vijayawada,2026-08-21
+CUST022,Kavya Iyer,kavya.iyer@example.com,9166978480,Vijayawada,2026-03-09
+CUST023,Sneha Verma,sneha.verma@example.com,8514627048,Warangal,2026-07-04
+CUST024,Kavya Singh,kavya.singh@example.com,9489325288,Hyderabad,2025-04-19
+CUST025,Swati Nair,swati.nair@example.com,7154303911,Visakhapatnam,2026-05-16
+CUST026,Shreya Chowdary,shreya.chowdary@example.com,9227824896,Chennai,2025-03-12
+CUST027,Anjali Iyer,anjali.iyer@example.com,9465787133,Bangalore,2025-07-25
+CUST028,Sanjay Sharma,sanjay.sharma@example.com,7930103105,Bengaluru,2026-07-22
+CUST029,Nikhil Rao,nikhil.rao@example.com,9738299737,Warangal,2025-10-13
+CUST030,Lakshmi Rao,lakshmi.rao@example.com,7656670106,Vizag,2025-04-07
+CUST031,Sanjay Iyer,sanjay.iyer@example.com,7338726247,Chennai,2025-04-22
+CUST032,Karthik Das,karthik.das@example.com,7080132677,Chennai,2026-07-18
+CUST033,Manish Sharma,manish.sharma@example.com,8064746872,Chennai,2025-06-18
+CUST034,Neha Rao,neha.rao@example.com,9805009788,Mumbai,2025-03-01
+CUST035,Priya Singh,priya.singh@example.com,7191361939,Coimbatore,2025-03-24
+CUST036,Priya Joshi,priya.joshi@example.com,8998543534,Kolkata,2025-03-25
+CUST037,Aditya Verma,aditya.verma@example.com,8510799118,Chennai,2025-11-04
+CUST038,Nikhil Gupta,nikhil.gupta@example.com,8135427849,Warangal,2025-05-16
+CUST039,Nikhil Sharma,nikhil.sharma@example.com,8124118244,Coimbatore,2026-07-22
+CUST040,Rahul Menon,rahul.menon@example.com,7487401640,Hyderabad,2025-12-18
+CUST041,Vikram Patel,vikram.patel@example.com,9680112805,Coimbatore,2026-03-29
+CUST042,Anjali Patel,anjali.patel@example.com,7045053315,Warangal,2026-03-17
+CUST043,Anjali Chowdary,anjali.chowdary@example.com,9232260256,Warangal,2026-02-21
+CUST044,Divya Gupta,divya.gupta@example.com,9160733754,Warangal,2025-06-13
+CUST045,Divya Rao,divya.rao@example.com,9365414586,Vijayawada,2025-01-25
+CUST046,Anjali Nair,anjali.nair@example.com,7429401965,Visakhapatnam,2025-01-29
+CUST047,Sanjay Kumar,sanjay.kumar@example.com,7693406088,Vijayawada,2026-06-08
+CUST048,Rahul Nair,rahul.nair@example.com,7595148465,Kolkata,2026-03-18
+CUST049,Neha Singh,neha.singh@example.com,7662994680,Pune,2025-05-11
+CUST050,Lakshmi Iyer,lakshmi.iyer@example.com,9577738721,Pune,2026-08-17
+CUST051,Nikhil Verma,nikhil.verma@example.com,7343320037,coimbatore ,2025-12-10
+CUST052,Lakshmi Verma,lakshmi.verma@example.com,7676320163,Mumbai,2026-08-13
+CUST053,Nikhil Das,nikhil.das@example.com,9317278895,Warangal,2025-02-21
+CUST054,Varun Joshi,varun.joshi@example.com,8872774348,Kochi,2026-06-01
+CUST055,Varun Reddy,varun.reddy@example.com,7455812236,Visakhapatnam,2025-10-20
+CUST056,Aditya Menon,aditya.menon@example.com,7665876036,Kolkata,2025-08-08
+CUST057,Harsha Menon,harsha.menon@example.com,9670546688,Warangal,2025-01-21
+CUST058,Swati Rao,swati.rao@example.com,7467065627,Mumbai,2026-05-15
+CUST059,Swati Singh,swati.singh@example.com,8990162720,Pune,2025-01-28
+CUST060,Manish Nair,manish.nair@example.com,8556464170,Visakhapatnam,2025-08-05
+CUST061,Anjali Sharma,anjali.sharma@example.com,7100330923,Mumbai,2025-12-25
+CUST062,Shreya Verma,shreya.verma@example.com,9374529912,Pune,2025-04-28
+CUST063,Sneha Joshi,sneha.joshi@example.com,8966319314,Vijayawada,2025-01-27
+CUST064,Swati Iyer,swati.iyer@example.com,9058651850,Kolkata,2025-05-04
+CUST065,Shreya Reddy,shreya.reddy@example.com,8726284987,Kochi,2026-03-20
+CUST066,Lakshmi Chowdary,lakshmi.chowdary@example.com,8314737996,Delhi,2025-10-02
+CUST067,Rohan Das,rohan.das@example.com,7735454948,Hyderabad,2025-11-29
+CUST068,Karthik Rao,karthik.rao@example.com,8837770143,Kolkata,2026-02-21
+CUST069,Harsha Nair,harsha.nair@example.com,9856855744,Pune,2026-04-30
+CUST070,Divya Reddy,divya.reddy@example.com,8182337498,Coimbatore,2025-07-17
+CUST071,Neha Reddy,neha.reddy@example.com,8352408240,Hyderabad,2025-07-18
+CUST072,Anjali Gupta,anjali.gupta@example.com,9710947775,Mumbai,2025-05-10
+CUST073,Priya Gupta,priya.gupta@example.com,7167190229,Pune,2026-05-05
+CUST074,Sneha Singh,sneha.singh@example.com,9993867749,Kolkata,2026-03-03
+CUST075,Neha Joshi,neha.joshi@example.com,9133412328,Bengaluru,2025-03-03
+CUST076,Kavya Sharma,kavya.sharma@example.com,8974034471,vijayawada ,2026-02-23
+CUST077,Harsha Verma,harsha.verma@example.com,8183242102,Warangal,2025-07-22
+CUST078,Harsha Gupta,harsha.gupta@example.com,7746488771,Coimbatore,2026-03-26
+CUST079,Priya Kumar,priya.kumar@example.com,9401399049,Hyderabad,2025-11-27
+CUST080,Kavya Das,kavya.das@example.com,9742967175,Kolkata,2026-06-16
+CUST081,Sanjay Nair,sanjay.nair@example.com,7567468071,Delhi,2025-04-18
+CUST082,Vikram Nair,vikram.nair@example.com,8808760385,Coimbatore,2025-04-29
+CUST083,Varun Iyer,varun.iyer@example.com,7482477109,Warangal,2025-02-22
+CUST084,Divya Menon,divya.menon@example.com,8808613171,Vijayawada,2025-06-12
+CUST085,Aditya Das,aditya.das@example.com,9467737826,Chennai,2025-10-26
+CUST086,Aditya Chowdary,aditya.chowdary@example.com,8658404499,Vijayawada,2025-03-13
+CUST087,Anjali Das,anjali.das@example.com,8886753396,Chennai,2025-12-20
+CUST088,Lakshmi Sharma,lakshmi.sharma@example.com,9766270289,Delhi,2025-11-22
+CUST089,Sneha Chowdary,sneha.chowdary@example.com,7870262174,Delhi,2026-03-27
+CUST090,Swati Menon,swati.menon@example.com,9158657809,Bengaluru,2026-02-12
+CUST091,Divya Verma,divya.verma@example.com,7161172400,Delhi,2025-10-22
+CUST092,Pooja Nair,pooja.nair@example.com,7386922219,Kolkata,2026-03-18
+CUST093,Swati Verma,swati.verma@example.com,8923747407,Pune,2025-09-04
+CUST094,Pooja Joshi,pooja.joshi@example.com,9647436713,Kolkata,2025-11-03
+CUST095,Neha Sharma,neha.sharma@example.com,8090974395,Chennai,2026-02-10
+CUST096,Vikram Verma,vikram.verma@example.com,9104709521,Pune,2025-05-21
+CUST097,Aarav Sharma,aarav.sharma097@example.com,9623285884,Mumbai,2025-12-01
+CUST098,Diya Reddy,diya.reddy098@example.com,8451712368,Delhi,2025-09-21
+CUST099,Ishaan Patel,ishaan.patel099@example.com,8048175496,Vijayawada,2025-04-03
+CUST100,Ananya Rao,ananya.rao100@example.com,7370985931,Vijayawada,2026-01-16
+CUST101,ANJALI GUPTA,ANJALI.GUPTA@EXAMPLE.COM,+91 9710947775,Mumbai,2025-05-10
+CUST102,NIKHIL VERMA,NIKHIL.VERMA@EXAMPLE.COM,+91 7343320037,Coimbatore,2025-12-10
+CUST103,VIKRAM VERMA,VIKRAM.VERMA@EXAMPLE.COM,+91 9104709521,Pune,2025-05-21
+CUST104,SHREYA REDDY,SHREYA.REDDY@EXAMPLE.COM,+91 8726284987,Kochi,2026-03-20
+CUST105,ANJALI IYER,ANJALI.IYER@EXAMPLE.COM,+91 9465787133,Bengaluru,2025-07-25

@@ -1,0 +1,7 @@
+Dataset,Filename,Total Records,Total Columns
+Website Orders,01_website_orders.csv,206,7
+Mobile Application Orders,02_mobile_application_orders.csv,170,7
+Customer Master,03_customer_master.csv,105,6
+Product Master,04_product_master.csv,30,6
+Payment Transactions,05_payment_transactions.csv,365,6
+Delivery Information,06_delivery_information.csv,324,6

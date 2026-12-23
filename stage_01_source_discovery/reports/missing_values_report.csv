@@ -1,0 +1,39 @@
+Dataset,Column,Missing Values,Missing Percentage
+Website Orders,website_order_id,0,0.0
+Website Orders,customer_id,4,1.94
+Website Orders,product_id,0,0.0
+Website Orders,order_date,0,0.0
+Website Orders,quantity,0,0.0
+Website Orders,unit_price,0,0.0
+Website Orders,order_status,0,0.0
+Mobile Application Orders,mobile_order_id,0,0.0
+Mobile Application Orders,customer_mobile,2,1.18
+Mobile Application Orders,item_code,0,0.0
+Mobile Application Orders,purchase_date,0,0.0
+Mobile Application Orders,item_quantity,0,0.0
+Mobile Application Orders,selling_price,2,1.18
+Mobile Application Orders,status,0,0.0
+Customer Master,customer_id,0,0.0
+Customer Master,customer_name,0,0.0
+Customer Master,email,0,0.0
+Customer Master,mobile_number,0,0.0
+Customer Master,city,0,0.0
+Customer Master,registration_date,0,0.0
+Product Master,product_id,0,0.0
+Product Master,product_name,0,0.0
+Product Master,category,0,0.0
+Product Master,brand,0,0.0
+Product Master,unit_price,0,0.0
+Product Master,stock_quantity,0,0.0
+Payment Transactions,payment_id,0,0.0
+Payment Transactions,order_reference,0,0.0
+Payment Transactions,payment_date,0,0.0
+Payment Transactions,payment_method,0,0.0
+Payment Transactions,payment_amount,0,0.0
+Payment Transactions,payment_status,0,0.0
+Delivery Information,delivery_id,0,0.0
+Delivery Information,order_reference,0,0.0
+Delivery Information,courier_partner,0,0.0
+Delivery Information,dispatch_date,21,6.48
+Delivery Information,delivery_date,65,20.06
+Delivery Information,delivery_status,0,0.0

@@ -1,0 +1,27 @@
+SHOPSPHERE - SOURCE DATA PROFILING REPORT
+============================================================
+
+DATASET SUMMARY
+Website Orders: 206 records, 7 columns
+Mobile Application Orders: 170 records, 7 columns
+Customer Master: 105 records, 6 columns
+Product Master: 30 records, 6 columns
+Payment Transactions: 365 records, 6 columns
+Delivery Information: 324 records, 6 columns
+
+MISSING VALUE ANALYSIS
+Website Orders - customer_id: 4 missing values
+Mobile Application Orders - customer_mobile: 2 missing values
+Mobile Application Orders - selling_price: 2 missing values
+Delivery Information - dispatch_date: 21 missing values
+Delivery Information - delivery_date: 65 missing values
+
+DUPLICATE RECORD ANALYSIS
+Website Orders: 6 duplicate rows
+Mobile Application Orders: 5 duplicate rows
+Customer Master: 0 duplicate rows
+Product Master: 0 duplicate rows
+Payment Transactions: 4 duplicate rows
+Delivery Information: 0 duplicate rows
+
+END OF REPORT
